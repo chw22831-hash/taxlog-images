@@ -1,0 +1,187 @@
+{
+ "size": 1080,
+ "height": 1350,
+ "panels": [
+  {
+   "photo": "posts/2026-11-30-comic/bg5.jpg",
+   "items": [
+    {
+     "type": "free",
+     "shade": 650,
+     "text": ""
+    },
+    {
+     "type": "free",
+     "text": "내 노후자금\n어디 갔어?!?!",
+     "x": 50,
+     "y": 50,
+     "size": 110,
+     "rot": -4,
+     "weight": 900,
+     "color": "#111",
+     "stroke": "#fff",
+     "sw": 12
+    },
+    {
+     "type": "free",
+     "center": true,
+     "text": "국민연금 석 달 새 202조 감소…\n김대리가 무너진 이유",
+     "y": 1050,
+     "size": 62,
+     "color": "#ff2a2a",
+     "stroke": "#000",
+     "sw": 12
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-11-30-comic/bg1.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "월요일 아침, 급여명세서 확인 중",
+     "center": true,
+     "y": 34,
+     "size": 34
+    },
+    {
+     "type": "bubble",
+     "text": "국민연금 또 떼갔네~\n뭐 노후에 돌려받는 거니까~",
+     "x": 20,
+     "y": 140,
+     "w": 560,
+     "tail": [
+      640,
+      560
+     ],
+     "size": 42
+    },
+    {
+     "type": "free",
+     "text": "(흐뭇)",
+     "x": 880,
+     "y": 300,
+     "size": 42,
+     "weight": 700,
+     "color": "#111",
+     "stroke": "#fff",
+     "sw": 7
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-11-30-comic/bg2.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "11월 27일 발표\n국민연금 적립금 석 달 새 [202조 원] 감소",
+     "center": true,
+     "y": 34,
+     "size": 36
+    },
+    {
+     "type": "bubble",
+     "text": "아이 X발!!! 202조?!?!\n내 노후자금!!!",
+     "x": 20,
+     "y": 190,
+     "w": 560,
+     "tail": [
+      520,
+      430
+     ],
+     "size": 46,
+     "bold": true
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-11-30-comic/bg3.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "[경제뉴스]\n국민연금 적립금(평가액)은 9월 말 1664조 원으로\n6월 말(1866조 원)보다 약 202조 원(10.8%) 줄었다.\n1~9월 누적 수익률(잠정)은 13.28%로, 6월 말(27.22%)보다 낮아졌다.\n감소분의 절반 이상은 국내주식 평가액 하락(약 108조 원) 영향.\n대부분 평가가치 변동으로, 확정된 손실과는 구분된다.\n(국민연금공단 기금운용본부 11/27 잠정집계, 데일리안·천지일보·한국경제 보도 종합)",
+     "x": 40,
+     "y": 34,
+     "w": 1000,
+     "size": 29,
+     "align": "left"
+    },
+    {
+     "type": "free",
+     "text": "(그러니까…\n주가 따라 평가액이\n줄었다는 거지…?)",
+     "x": 670,
+     "y": 520,
+     "size": 36,
+     "weight": 600,
+     "color": "#fff",
+     "stroke": "#111",
+     "sw": 7
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-11-30-comic/bg4.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "그날 밤",
+     "center": true,
+     "y": 34,
+     "size": 34
+    },
+    {
+     "type": "bubble",
+     "text": "그래! 내 노후는 내가 챙긴다!\n연금저축이라도 들어야지!",
+     "x": 30,
+     "y": 130,
+     "w": 640,
+     "tail": [
+      600,
+      580
+     ],
+     "size": 42,
+     "bold": true
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-11-30-comic/bg5.jpg",
+   "items": [
+    {
+     "type": "free",
+     "text": "근데 넣을 돈이\n없잖아!!! X발…",
+     "x": 40,
+     "y": 50,
+     "size": 88,
+     "rot": -3,
+     "weight": 900,
+     "color": "#111",
+     "stroke": "#fff",
+     "sw": 12
+    },
+    {
+     "type": "free",
+     "text": "(텅—)",
+     "x": 90,
+     "y": 1120,
+     "size": 44,
+     "weight": 700,
+     "color": "#fff",
+     "stroke": "#111",
+     "sw": 7
+    },
+    {
+     "type": "free",
+     "text": "※ 일반 정보 제공 목적이며 투자 권유가 아닙니다.",
+     "x": 34,
+     "y": 1304,
+     "size": 22,
+     "weight": 500,
+     "color": "#fff",
+     "stroke": "#000",
+     "sw": 4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+Dreamina Seedream 5.5, 1728:2160, ref main_char_ref2. Template = posts/2026-11-27-comic/prompts.txt + "Rounded human skull shape, realistic human head proportions." after the reference sentence.
+P1 action: sitting relaxed at an office desk leaning back in the chair, holding a paper payslip, smiling contentedly with half-closed eyes | office cubicles, CRT monitor
+P2 action: bus stop, phone close to face in extreme shock, mouth wide open screaming, his own two eyes bulging forward (exactly two eyes) | grey bus stop, overcast
+P3 action: park bench, confused frown, scratching head, looking at phone | park, bare autumn trees
+P4 action: home desk at night, determined face, fist raised, boxy laptop | small studio, desk lamp
+P5 action: kneeling, empty wallet, screaming in comic despair, cartoon tears | tiny shabby studio floor, noodle cups (labels pixelated in post)
+Picks: P1 #2/4, P2 #4/4, P3 #2/2, P4 #2/2, P5 #1/2. P1 payslip text pixelated; P4 stray cursor patched.

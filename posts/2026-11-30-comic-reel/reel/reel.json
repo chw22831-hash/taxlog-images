@@ -1,0 +1,58 @@
+{
+ "bgm": {
+  "seed": 20261130,
+  "key": "A"
+ },
+ "scene_sec": 5.6,
+ "xfade": 0.5,
+ "scenes": [
+  {
+   "photo": "photos/unsplash/dw7LTHpPuzs.jpg",
+   "cover": true,
+   "lines": [
+    "국민연금 적립금",
+    "석 달 새",
+    "[202조 감소]",
+    "[내 노후자금 괜찮나?]"
+   ]
+  },
+  {
+   "photo": "photos/unsplash/WD0xEgnTsqE.jpg",
+   "headline": "석 달 만에,\n[-202조]",
+   "points": [
+    "6월 말 **1866조** 원",
+    "9월 말 **1664조** 원",
+    "**10.8%** 감소(잠정)"
+   ]
+  },
+  {
+   "photo": "photos/unsplash/M8s5ulbcHQg.jpg",
+   "headline": "가장 큰 이유,\n[국내주식]",
+   "points": [
+    "국내주식 평가액 약 **108조** 감소",
+    "감소분의 **절반 이상**",
+    "대부분 **평가가치** 변동"
+   ]
+  },
+  {
+   "photo": "photos/unsplash/OpDtXWGbSnM.jpg",
+   "headline": "1~9월 누적,\n[13.28%]",
+   "points": [
+    "누적 수익률(잠정)",
+    "6월 말엔 **27.22%**",
+    "확정된 손실과는 **구분**"
+   ]
+  },
+  {
+   "photo": "photos/unsplash/Z6KTJQ6a0_Q.jpg",
+   "headline": "내 노후 준비라면,\n[세액공제 체크]",
+   "points": [
+    "연금저축+IRP **연 900만원** 한도",
+    "총급여 5500만원 이하 **16.5%**",
+    "초과 **13.2%**(지방소득세 포함)"
+   ],
+   "follow": "세액공제 제도가 궁금하다면\n[DM] 주세요",
+   "foot": "출처: 국민연금공단 기금운용본부 11/27 잠정집계, 데일리안·천지일보·한국경제 보도\nPhoto: art_almighty / Unsplash · Music: Tax.Log 자체 제작\n일반 정보 제공 목적이며 투자 권유가 아닙니다."
+  }
+ ]
+}

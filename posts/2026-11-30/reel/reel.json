@@ -1,0 +1,59 @@
+{
+ "bgm": {
+  "seed": 20261130,
+  "key": "A"
+ },
+ "scene_sec": 5.6,
+ "xfade": 0.5,
+ "scenes": [
+  {
+   "photo": "photos/unsplash/D0MdbkFNoBU.jpg",
+   "cover": true,
+   "lines": [
+    "10월 소매판매,",
+    "[4.2% 감소]",
+    "6년 3개월 만 최대",
+    "[무엇이 줄었나?]"
+   ]
+  },
+  {
+   "photo": "photos/unsplash/gp8z0Mtps-M.jpg",
+   "headline": "생산·소비·투자\n[트리플 감소]",
+   "points": [
+    "전산업생산 **-2.1%**",
+    "소매판매 **-4.2%**",
+    "설비투자 **-0.9%**",
+    "(모두 전월 대비, 8월 이후 두 달 만)"
+   ]
+  },
+  {
+   "photo": "photos/unsplash/NLXRFeJWFp8.jpg",
+   "headline": "옷·폰·먹거리\n[모두 줄어]",
+   "points": [
+    "의복 등 준내구재 **-6.6%**",
+    "통신기기·컴퓨터 등 내구재 **-5.9%**",
+    "음식료품 등 비내구재 **-2.6%**"
+   ]
+  },
+  {
+   "photo": "photos/unsplash/zeLy7jJKQO4.jpg",
+   "headline": "통신기기·컴퓨터\n[판매 -18.0%]",
+   "points": [
+    "소매판매 세부 품목, 전월 대비",
+    "9월 스마트폰 신제품 출시 반동 등 거론",
+    "반도체값 상승에 따른 기기값 인상도 영향 분석",
+    "의복은 따뜻한 날씨 영향 등으로 부진 분석"
+   ]
+  },
+  {
+   "photo": "photos/unsplash/vk_H8BOvtXQ_edit.jpg",
+   "headline": "9월 추석 효과,\n[기저효과 거론]",
+   "points": [
+    "9월 추석 명절 효과 등에 따른 기저효과 거론",
+    "반도체 생산(전월 대비)\n9월 **+19.2%** → 10월 **-7.4%**"
+   ],
+   "follow": "절세 관련해 궁금한 점은 편하게 DM 주세요\n놓치기 싫다면 [@taxlog_woo] 팔로우",
+   "foot": "출처: 국가데이터처 10월 산업활동동향(아시아경제·MTN·경북도민일보·위키리크스한국)\nPhoto: Declan Sun / Unsplash · Music: Tax.Log 자체 제작\n일반 정보 제공 목적이며 투자 권유가 아닙니다."
+  }
+ ]
+}

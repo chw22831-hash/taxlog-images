@@ -1,0 +1,226 @@
+{
+ "size": 1080,
+ "height": 1350,
+ "panels": [
+  {
+   "photo": "posts/2026-11-26-comic/bg2.jpg",
+   "items": [
+    {
+     "type": "free",
+     "shade": 650,
+     "text": ""
+    },
+    {
+     "type": "free",
+     "text": "1천만 원 긁었는데\n공제 0원?!?!",
+     "x": 40,
+     "y": 50,
+     "size": 104,
+     "rot": -4,
+     "weight": 900,
+     "color": "#111",
+     "stroke": "#fff",
+     "sw": 12
+    },
+    {
+     "type": "free",
+     "text": "(총급여 4천만 원 기준)",
+     "x": 60,
+     "y": 300,
+     "size": 40,
+     "weight": 700,
+     "color": "#fff",
+     "stroke": "#000",
+     "sw": 7
+    },
+    {
+     "type": "free",
+     "center": true,
+     "text": "연말정산 전에 꼭 확인하셔야 합니다\n카드 소득공제 '25% 문턱'",
+     "y": 1050,
+     "size": 58,
+     "color": "#ff2a2a",
+     "stroke": "#000",
+     "sw": 12
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-11-26-comic/bg4.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "12월 1일, 올해 카드 사용 마감까지 한 달",
+     "center": true,
+     "y": 34,
+     "size": 34
+    },
+    {
+     "type": "bubble",
+     "text": "올해 카드 진짜 많이 긁었으니까\n공제도 많이 받겠지…?",
+     "x": 20,
+     "y": 140,
+     "w": 640,
+     "tail": [
+      720,
+      470
+     ],
+     "size": 40
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-11-26-comic/bg2.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "[1. 25% 문턱]",
+     "center": true,
+     "y": 34,
+     "size": 36
+    },
+    {
+     "type": "bubble",
+     "text": "아이 X발!! 총급여의 [25%]까지는\n공제가 하나도 안 된다고?!",
+     "x": 20,
+     "y": 130,
+     "w": 660,
+     "tail": [
+      420,
+      540
+     ],
+     "size": 42,
+     "bold": true
+    },
+    {
+     "type": "free",
+     "text": "(총급여 4천만 원이면\n1천만 원까지는 공제 0원…)",
+     "x": 600,
+     "y": 1080,
+     "size": 36,
+     "weight": 600,
+     "color": "#fff",
+     "stroke": "#111",
+     "sw": 7
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-11-27-comic/bg4.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "[2. 넘는 몫은 결제수단 따라]",
+     "center": true,
+     "y": 34,
+     "size": 36
+    },
+    {
+     "type": "bubble",
+     "text": "넘는 몫이 신용카드면 [15%],\n체크카드·현금영수증이면 [30%]…?\n문턱은 신용카드 쓴 돈부터 채운다고?",
+     "x": 20,
+     "y": 120,
+     "w": 760,
+     "tail": [
+      660,
+      560
+     ],
+     "size": 38
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-11-26-comic/bg5.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "[3. 연말정산 미리보기]",
+     "center": true,
+     "y": 34,
+     "size": 36
+    },
+    {
+     "type": "bubble",
+     "text": "홈택스 미리보기에서\n1~9월 카드 사용액부터\n확인할 수 있다고?!",
+     "x": 20,
+     "y": 130,
+     "w": 560,
+     "tail": [
+      540,
+      600
+     ],
+     "size": 42,
+     "bold": true
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-11-27-comic/bg5.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "[절세정보]\n· 총급여 25% 넘게 쓴 몫부터 공제\n· 신용카드 15%\n· 체크카드·현금영수증 30%\n· 전통시장·대중교통 40%\n· 문턱은 신용카드 사용분부터 채움\n· 기본한도 300만 원(7천만 원 초과 250만)\n· 미리보기: 홈택스, 12월 18일까지\n(2026년 사용분 기준 · 출처: 정책브리핑·KB·신한)",
+     "x": 24,
+     "y": 24,
+     "w": 1032,
+     "size": 37,
+     "align": "left"
+    },
+    {
+     "type": "free",
+     "text": "(남은 한 달은\n체크카드로 가야 하나…)",
+     "x": 40,
+     "y": 1150,
+     "size": 36,
+     "weight": 600,
+     "color": "#fff",
+     "stroke": "#111",
+     "sw": 7
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-11-26-comic/bg6.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "그날 밤",
+     "center": true,
+     "y": 34,
+     "size": 34
+    },
+    {
+     "type": "bubble",
+     "text": "근데 내 연봉이면\n얼마까지 써야 공제되는 거야!!!",
+     "x": 30,
+     "y": 130,
+     "w": 660,
+     "tail": [
+      640,
+      500
+     ],
+     "size": 42,
+     "bold": true
+    },
+    {
+     "type": "box",
+     "text": "총급여별 '25% 문턱' 금액이 궁금하다면\n댓글에 [카드] 남겨주세요! DM으로 보내드려요",
+     "center": true,
+     "y": 1110,
+     "size": 34
+    },
+    {
+     "type": "free",
+     "text": "※ 일반 정보 제공 목적이며 투자 권유가 아닙니다.",
+     "x": 34,
+     "y": 1304,
+     "size": 22,
+     "weight": 500,
+     "color": "#fff",
+     "stroke": "#000",
+     "sw": 4
+    }
+   ]
+  }
+ ]
+}

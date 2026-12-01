@@ -1,0 +1,191 @@
+{
+ "size": 1080,
+ "height": 1350,
+ "panels": [
+  {
+   "photo": "posts/2026-12-01-comic-kospi/bg5.jpg",
+   "items": [
+    {
+     "type": "free",
+     "shade": 650,
+     "text": ""
+    },
+    {
+     "type": "free",
+     "text": "올랐는데\n왜 화나?!?!",
+     "x": 60,
+     "y": 110,
+     "size": 130,
+     "rot": -4,
+     "weight": 900,
+     "color": "#111",
+     "stroke": "#fff",
+     "sw": 12
+    },
+    {
+     "type": "free",
+     "center": true,
+     "text": "코스피 오른 날…\n김대리 계좌만 아직 파란 이유",
+     "y": 1050,
+     "size": 62,
+     "color": "#ff2a2a",
+     "stroke": "#000",
+     "sw": 12
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-12-01-comic-kospi/bg1.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "12월 1일(화) 출근길",
+     "center": true,
+     "y": 34,
+     "size": 34
+    },
+    {
+     "type": "bubble",
+     "text": "코스피 올랐대!!\n오늘은 나도\n[빨간불]이겠지?!",
+     "x": 470,
+     "y": 130,
+     "w": 560,
+     "tail": [
+      420,
+      735
+     ],
+     "size": 44
+    },
+    {
+     "type": "free",
+     "text": "(설렘 폭발)",
+     "x": 60,
+     "y": 330,
+     "size": 40,
+     "weight": 700,
+     "color": "#111",
+     "stroke": "#fff",
+     "sw": 7
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-12-01-comic-kospi/bg2.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "회사 도착, 몰래 앱 오픈",
+     "center": true,
+     "y": 34,
+     "size": 34
+    },
+    {
+     "type": "bubble",
+     "text": "…어? 잠깐만…\n왜 아직도 [파란불]이야…?",
+     "x": 20,
+     "y": 140,
+     "w": 620,
+     "tail": [
+      600,
+      885
+     ],
+     "size": 42
+    },
+    {
+     "type": "free",
+     "text": "(동공지진)",
+     "x": 720,
+     "y": 300,
+     "size": 40,
+     "weight": 700,
+     "color": "#111",
+     "stroke": "#fff",
+     "sw": 7
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-12-01-comic-kospi/bg3.jpg",
+   "items": [
+    {
+     "type": "bubble",
+     "text": "아 맞다…\n나 삼전 [꼭대기]에서 샀지…",
+     "x": 20,
+     "y": 40,
+     "w": 640,
+     "tail": [
+      545,
+      775
+     ],
+     "size": 44,
+     "bold": true
+    },
+    {
+     "type": "free",
+     "text": "아 완전\n킹받네!!!",
+     "x": 720,
+     "y": 250,
+     "size": 52,
+     "rot": 4,
+     "weight": 900,
+     "color": "#ff2a2a",
+     "stroke": "#fff",
+     "sw": 9
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-12-01-comic-kospi/bg4.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "[경제뉴스]\nPLACEHOLDER",
+     "x": 40,
+     "y": 34,
+     "w": 1000,
+     "size": 31,
+     "align": "left"
+    },
+    {
+     "type": "free",
+     "text": "(영혼 가출 중…)",
+     "x": 640,
+     "y": 440,
+     "size": 38,
+     "weight": 700,
+     "color": "#111",
+     "stroke": "#fff",
+     "sw": 7
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-12-01-comic-kospi/bg5.jpg",
+   "items": [
+    {
+     "type": "free",
+     "text": "X발, 으아아아아악!!!\n나는 똥멍청이야!!\n이제 손가락이 아닌\n발가락까지 X게 생겼잖아…",
+     "x": 30,
+     "y": 40,
+     "size": 74,
+     "rot": -2,
+     "weight": 900,
+     "color": "#111",
+     "stroke": "#fff",
+     "sw": 12
+    },
+    {
+     "type": "free",
+     "text": "※ 일반 정보 제공 목적이며 투자 권유가 아닙니다.",
+     "x": 34,
+     "y": 1304,
+     "size": 22,
+     "weight": 500,
+     "color": "#fff",
+     "stroke": "#000",
+     "sw": 4
+    }
+   ]
+  }
+ ]
+}

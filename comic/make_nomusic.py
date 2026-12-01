@@ -6,7 +6,7 @@
 """
 import os, subprocess, sys, glob
 from PIL import Image, ImageFilter, ImageEnhance, ImageDraw, ImageFont
-d, title, durs = sys.argv[1], sys.argv[2], [float(x) for x in sys.argv[3].split(",")]
+d, title, durs = os.path.abspath(sys.argv[1]), sys.argv[2], [float(x) for x in sys.argv[3].split(",")]
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 pages = sorted(glob.glob(os.path.join(d, "0[0-9].jpg")))
 assert len(pages) == len(durs), (len(pages), len(durs))

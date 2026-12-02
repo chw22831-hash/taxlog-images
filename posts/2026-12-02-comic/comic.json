@@ -1,0 +1,230 @@
+{
+ "size": 1080,
+ "height": 1350,
+ "panels": [
+  {
+   "photo": "posts/2026-12-02-comic/bg5.jpg",
+   "items": [
+    {
+     "type": "free",
+     "shade": 650,
+     "text": ""
+    },
+    {
+     "type": "free",
+     "text": "팔자마자\n올랐다?!?!",
+     "x": 60,
+     "y": 100,
+     "size": 130,
+     "rot": -4,
+     "weight": 900,
+     "color": "#111",
+     "stroke": "#fff",
+     "sw": 12
+    },
+    {
+     "type": "free",
+     "center": true,
+     "text": "겨우 탈출한 다음 날…\n김대리가 무릎 꿇은 이유",
+     "y": 1050,
+     "size": 62,
+     "color": "#ff2a2a",
+     "stroke": "#000",
+     "sw": 12
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-12-02-comic/bg1.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "12월 1일(화)",
+     "center": true,
+     "y": 34,
+     "size": 34
+    },
+    {
+     "type": "bubble",
+     "text": "그래… 좀 올랐을 때\n[탈출]하자…\n이 정도면 손절이다…",
+     "x": 30,
+     "y": 130,
+     "w": 600,
+     "tail": [
+      500,
+      545
+     ],
+     "size": 44
+    },
+    {
+     "type": "free",
+     "text": "(손가락 덜덜)",
+     "x": 720,
+     "y": 330,
+     "size": 40,
+     "weight": 700,
+     "color": "#fff",
+     "stroke": "#111",
+     "sw": 7
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-12-02-comic/bg2.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "그날 밤",
+     "center": true,
+     "y": 34,
+     "size": 34
+    },
+    {
+     "type": "bubble",
+     "text": "탈출 감사합니다…\n이제 [발 뻗고] 잔다…",
+     "x": 420,
+     "y": 130,
+     "w": 620,
+     "tail": [
+      700,
+      520
+     ],
+     "size": 44
+    },
+    {
+     "type": "free",
+     "text": "(세상 평온)",
+     "x": 60,
+     "y": 330,
+     "size": 40,
+     "weight": 700,
+     "color": "#fff",
+     "stroke": "#111",
+     "sw": 7
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-12-02-comic/bg3.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "다음 날 오전",
+     "center": true,
+     "y": 34,
+     "size": 34
+    },
+    {
+     "type": "bubble",
+     "text": "…어? 잠깐만…\n삼전 [20만]…?\n닉스 [130만]…??",
+     "x": 20,
+     "y": 120,
+     "w": 560,
+     "tail": [
+      420,
+      560
+     ],
+     "size": 44,
+     "bold": true
+    },
+    {
+     "type": "free",
+     "text": "(동공 대지진)",
+     "x": 690,
+     "y": 250,
+     "size": 40,
+     "weight": 700,
+     "color": "#111",
+     "stroke": "#fff",
+     "sw": 7
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-12-02-comic/bg4.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "[경제뉴스]\n12월 1일 개인은 코스피에서 1조3336억 원 순매도,\n같은 날 외국인은 9천억 원대 순매수.\n2일 오전 삼성전자는 장중 한때 20만2500원,\nSK하이닉스는 장중 한때 133만2000원까지.\n미국 반도체주 강세 등이 거론됐다.\n(파이낸셜뉴스·PPSS·SBS·엠에스투데이, 오전 보도 기준)",
+     "x": 24,
+     "y": 24,
+     "w": 1032,
+     "size": 37,
+     "align": "left"
+    },
+    {
+     "type": "free",
+     "text": "아 진짜 킹받네…",
+     "x": 560,
+     "y": 1180,
+     "size": 50,
+     "rot": -3,
+     "weight": 900,
+     "color": "#ff2a2a",
+     "stroke": "#fff",
+     "sw": 9
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-12-02-comic/bg5.jpg",
+   "items": [
+    {
+     "type": "free",
+     "text": "X발, 으아아아아악!!!\n나는 똥멍청이야!!\n탈출한 줄 알았는데…\n주식은 진짜 모르겠다…",
+     "x": 30,
+     "y": 40,
+     "size": 76,
+     "rot": -2,
+     "weight": 900,
+     "color": "#111",
+     "stroke": "#fff",
+     "sw": 12
+    }
+   ]
+  },
+  {
+   "photo": "posts/2026-12-02-comic/bg6.jpg",
+   "items": [
+    {
+     "type": "box",
+     "text": "[절세정보] 국내 주식 팔 때 세금\n· 코스피: 증권거래세 0.05%\n  + 농어촌특별세 0.15% = 0.20%\n· 코스닥: 증권거래세 0.20%\n· 이익이든 손실이든 팔 때마다 부과\n· 예) 1,000만 원어치 팔면 2만 원\n(2026년 1월 1일 양도분부터 · 출처: 이코노미스트·SBS Biz)",
+     "x": 24,
+     "y": 24,
+     "w": 1032,
+     "size": 37,
+     "align": "left"
+    },
+    {
+     "type": "free",
+     "text": "(손해 봤는데\n세금도 내…?)",
+     "x": 680,
+     "y": 900,
+     "size": 38,
+     "weight": 700,
+     "color": "#fff",
+     "stroke": "#111",
+     "sw": 7
+    },
+    {
+     "type": "box",
+     "text": "주식 세금 총정리가 궁금하다면\n댓글에 [세금] 남겨주세요! DM으로 보내드려요",
+     "center": true,
+     "y": 1110,
+     "size": 34
+    },
+    {
+     "type": "free",
+     "text": "※ 일반 정보 제공 목적이며 투자 권유가 아닙니다.",
+     "x": 34,
+     "y": 1304,
+     "size": 22,
+     "weight": 500,
+     "color": "#fff",
+     "stroke": "#000",
+     "sw": 4
+    }
+   ]
+  }
+ ]
+}

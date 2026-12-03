@@ -38,7 +38,7 @@ for l in out:
 imghtml=""
 for n,desc in imgs:
     b=base64.b64encode(open(f"{d}/{int(n):02d}.jpg","rb").read()).decode()
-    imghtml+=f'<div class="img"><img src="data:image/jpeg;base64,{b}" alt="{html.escape(desc)}" width="1080" height="1080"><div class="ib"><span>이미지 {n} · {html.escape(desc)}</span><button type="button" class="ci">이미지 {n} 복사</button><a class="dl" href="data:image/jpeg;base64,{b}" download="{date}_{int(n):02d}.jpg">저장</a></div></div>'
+    imghtml+=f'<div class="img"><img src="data:image/jpeg;base64,{b}" alt="{html.escape(desc)}" width="1080" height="1080"><div class="ib"><span>이미지 {n} · {html.escape(desc)}</span><button type="button" class="ci">이미지 {n} 복사</button><button type="button" class="dl" data-f="{date}_{int(n):02d}.jpg">이미지 {n} 저장</button></div></div>'
 page=f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HWPrivate 블로그 원고 {date}</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap">
 <style>
@@ -55,7 +55,7 @@ button{{font:inherit;font-size:14px;font-weight:700;border:0;border-radius:8px;p
 button:focus-visible{{outline:3px solid var(--warn);outline-offset:2px}}button.done{{background:var(--ok)}}button.fail{{background:var(--warn)}}
 .prev{{border-top:1px solid var(--line);padding-top:12px;max-height:420px;overflow:auto;font-size:15px}}.prev h3{{font-size:17px;font-weight:900;margin:0}}.prev p{{margin:0}}.prev .gap{{height:1.2em}}
 .ph{{color:var(--accent);font-weight:700}}.imgs{{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}}
-.img{{border:1px solid var(--line);border-radius:10px;overflow:hidden;display:grid;align-content:start}}.img img{{width:100%;height:auto;display:block}}.dl{{font-size:14px;font-weight:700;color:var(--accent);margin-left:8px}}
+.img{{border:1px solid var(--line);border-radius:10px;overflow:hidden;display:grid;align-content:start}}.img img{{width:100%;height:auto;display:block}}button.dl{{background:transparent;color:var(--accent);border:1px solid var(--accent)}}
 .ib{{display:grid;gap:8px;padding:10px;font-size:13px;color:var(--sub)}}#clip{{position:fixed;left:-9999px;top:0;background:#fff;color:#000}}
 </style></head><body>
 <div class="wrap">
@@ -65,7 +65,7 @@ button:focus-visible{{outline:3px solid var(--warn);outline-offset:2px}}button.d
 <p class="hint">검은 글씨, 소제목 굵게, 문단 사이 빈 줄까지 맞춰서 복사돼요. 이미지 자리에는 "▶ [이미지 N] 자리" 줄이 들어가요.</p>
 <div class="prev">{"".join(prev)}</div></section>
 <section class="step"><div class="sh"><b><i>3</i>이미지 {len(imgs)}장</b></div>
-<p class="hint">네이버에 붙여넣은 "▶ [이미지 N] 자리" 줄을 지우고, 그 자리에 커서를 둔 채 아래 버튼으로 복사한 이미지를 Ctrl+V로 붙여넣어요. 버튼이 안 되면 이미지를 우클릭해 "이미지 복사"를 누르거나, "저장"으로 내려받아 네이버 사진 첨부로 올려도 돼요(대화창 미리보기에서는 복사 버튼이 막힐 수 있어요).</p>
+<p class="hint">네이버에 붙여넣은 "▶ [이미지 N] 자리" 줄을 지우고, 그 자리에 커서를 둔 채 아래 버튼으로 복사한 이미지를 Ctrl+V로 붙여넣어요. 버튼이 안 되면 이미지를 우클릭(휴대폰은 길게 누르기)해 "이미지 복사"를 누르거나, "저장" 버튼으로 내려받아 네이버 사진 첨부로 올려도 돼요.</p>
 <div class="imgs">{imghtml}</div></section>
 <section class="step"><div class="sh"><b><i>4</i>태그</b><button type="button" id="bg">태그 복사</button></div><div class="val" id="g">{html.escape(tagsec)}</div></section>
 </div>
@@ -85,6 +85,10 @@ document.querySelectorAll('.ci').forEach(b=>b.onclick=async()=>{{const img=b.clo
  try{{const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;c.getContext('2d').drawImage(img,0,0);
  const blob=await new Promise(r=>c.toBlob(r,'image/png'));await navigator.clipboard.write([new ClipboardItem({{'image/png':blob}})]);mark(b,true)}}
  catch(x){{mark(b,false,'우클릭 → 이미지 복사')}}}});
+ document.querySelectorAll('.dl').forEach(b=>b.onclick=async()=>{{const img=b.closest('.img').querySelector('img'),f=b.dataset.f;
+ const blob=await (await fetch(img.src)).blob();let dl=null;try{{dl=window.claude&&window.claude.use?await window.claude.use('downloads'):null}}catch(x){{}}
+ if(dl){{try{{await dl.save({{filename:f,data:blob}});mark(b,true,'')}}catch(x){{mark(b,false,x&&x.code==='declined'?'취소됨':'저장 안 됨 · 길게 눌러 저장')}}return}}
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=f;document.body.appendChild(a);a.click();a.remove();mark(b,true)}});
 }}
 </script>
 </body></html>'''
